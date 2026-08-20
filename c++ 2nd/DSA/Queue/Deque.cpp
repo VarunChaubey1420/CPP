@@ -116,7 +116,7 @@ int main() {
     int choice;
 
     do {
-        cout << "\n----- Queue MENU -----\n";
+        cout << "\n----- Deque MENU -----\n";
         cout << "1. InsertRight\n";
         cout << "2. InsertLeft\n";
         cout << "3. DeleteRight\n";
