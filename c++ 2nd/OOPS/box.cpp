@@ -1,0 +1,22 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+class Box{
+    private:
+        double width = 0,height = 0;
+    public:
+        Box& setWidth(double w){
+            width = w;
+            return *this;
+        }
+        Box& setHeight(double h){
+            height = h;
+            return *this;
+        }
+};
+
+
+int main(){
+    Box myBox;
+    myBox.setWidth(10.5).setHeight(5.2);
+}
