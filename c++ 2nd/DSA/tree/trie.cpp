@@ -40,16 +40,17 @@ int main() {
     insert("application");
     insert("bat");
     insert("ball");
-    cout << "Search apple: " << search("apple") << endl;
-    cout << "Search app: " << search("app") << endl;
-    cout << "Search appl: " << search("appl") << endl;
-    cout << "Search bat: " << search("bat") << endl;
-    cout << "Search cat: " << search("cat") << endl;
-    cout << "\n";
-    cout << "Prefix app: " << prefix_Search("app") << endl;
-    cout << "Prefix appl: " << prefix_Search("appl") << endl;
-    cout << "Prefix bat: " << prefix_Search("bat") << endl;
-    cout << "Prefix ba: " << prefix_Search("ba") << endl;
-    cout << "Prefix cat: " << prefix_Search("cat") << endl;
+    cout << boolalpha;
+    cout << search("apple") << endl;
+    cout << search("app") << endl;
+    cout << search("appl") << endl;
+    cout << search("bat") << endl;
+    cout << search("cat") << endl;
+    cout << endl;
+    cout << prefix_Search("app") << endl;
+    cout << prefix_Search("appl") << endl;
+    cout << prefix_Search("bat") << endl;
+    cout << prefix_Search("ba") << endl;
+    cout << prefix_Search("cat") << endl;
     return 0;
 }
